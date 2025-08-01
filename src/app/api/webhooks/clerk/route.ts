@@ -24,7 +24,7 @@ export async function POST(req: Request) {
   const body = JSON.stringify(payload);
 
  
-  // @ts-expect-error - svix has no type definitions
+
   const { Webhook } = await import('svix');
   const wh = new Webhook(WEBHOOK_SECRET);
 
